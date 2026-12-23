@@ -1,5 +1,7 @@
 # Backwork MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tylergibbs1-backwork-mcp-f22f061a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tylergibbs1-backwork-mcp-f22f061a)
+
 [![npm](https://img.shields.io/npm/v/@backwork/mcp)](https://www.npmjs.com/package/@backwork/mcp)
 [![CI](https://github.com/tylergibbs1/backwork-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/tylergibbs1/backwork-mcp/actions/workflows/ci.yml)
 
